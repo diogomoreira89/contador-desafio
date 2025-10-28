@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <title>
+            contador 
+        </title>
+    </head>
+    <body>
+        <h1>contador</h1>
+        <p id="demo"></p>
+        <button onclick="aumentar()">mais </button>
+        <button onclick="diminuir()">menos</button>
+    </body>
+    <script>
+        let batata = 10
+
+        function mudartexto() {
+            document.getElementById("demo").innerHTML = batata
+        }
+
+        mudartexto()
+
+        function aumentar(){
+            batata ++
+            console.log("clicou na funcao aumentar", batata)
+            mudartexto()
+        }
+
+        function diminuir(){
+            batata --
+            console.log("clicou na funcao diminuir", batata)
+            mudartexto()
+        }
+    </script>
+</html>
